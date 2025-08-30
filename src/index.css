@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Keep any global styles from App.css; Tailwind will coexist */
+
+
